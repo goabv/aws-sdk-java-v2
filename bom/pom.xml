@@ -1910,6 +1910,11 @@
             </dependency>
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
+                <artifactId>bedrock-enhanced</artifactId>
+                <version>${awsjavasdk.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
                 <artifactId>bedrock</artifactId>
                 <version>${awsjavasdk.version}</version>
             </dependency>

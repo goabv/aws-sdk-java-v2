@@ -338,6 +338,8 @@
             <Class name="~software\.amazon\.awssdk\.http\.apache\.internal\.conn\.IdleConnectionReaper\$ReaperTask" />
             <Class name="~software\.amazon\.awssdk\.http\.apache5\.internal\.conn\.IdleConnectionReaper\$ReaperTask" />
             <Class name="~software\.amazon\.awssdk\.core\.internal\.retry\.RateLimitingTokenBucket" />
+            <Class name="~software\.amazon\.awssdk\.enhanced\.bedrock\.internal\.BedrockRetryHandler" />
+            <Class name="~software\.amazon\.awssdk\.enhanced\.bedrock\.internal\.TokenBucketRateLimiter" />
             <Class name="~software\.amazon\.awssdk\.core\.internal\.waiters\.WaiterExecutor" />
             <Class name="~software\.amazon\.awssdk\.regions\.internal\.util\.EC2MetadataUtils" />
             <Class name="~software\.amazon\.awssdk\.regions\.util\.HttpResourcesUtils" />

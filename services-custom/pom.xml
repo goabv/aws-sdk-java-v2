@@ -28,6 +28,7 @@
     <url>https://aws.amazon.com/sdkforjava</url>
 
     <modules>
+        <module>bedrock-enhanced</module>
         <module>dynamodb-enhanced</module>
         <module>s3-transfer-manager</module>
         <module>iam-policy-builder</module>
